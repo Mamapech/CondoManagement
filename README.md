@@ -6,7 +6,7 @@ It's written in Kotlin with Jetpack Compose (Material 3) and uses Firebase for e
 
 ## Demo video
 
-file:///Users/mamapech/Desktop/Screen_recording_20261016_121006.webm
+A screen recording of the app is in this Google Drive folder: [CondoCare demo](https://drive.google.com/drive/folders/11dXj0GDek1RoH8-irtT5akt28_rGW7XB)
 
 ## How it works
 
